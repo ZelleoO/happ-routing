@@ -9,7 +9,7 @@
   "DomesticDNSDomain": "",
   "DomesticDNSIP": "77.88.8.8",
   "Geoipurl": "https://raw.githubusercontent.com/ZelleoO/happ-routing/release/geoip.dat",
-"Geositeurl": "https://raw.githubusercontent.com/ZelleoO/happ-routing/release/geosite.dat",
+  "Geositeurl": "https://raw.githubusercontent.com/ZelleoO/happ-routing/release/geosite.dat",
   "DnsHosts": {
     "cloudflare-dns.com": "1.1.1.1"
   },
