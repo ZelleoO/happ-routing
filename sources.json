@@ -16,6 +16,11 @@
       "format": "mihomo"
     },
     {
+      "tag": "instagram",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/instagram.list",
+      "format": "mihomo"
+    },
+    {
       "tag": "youtube",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list",
       "format": "mihomo"
