@@ -89,7 +89,6 @@
     "geoip:twitter",
     "geoip:telegram",
     "geoip:rkn-ip"
-],
   ],
   "BlockSites": [],
   "BlockIp": [],
