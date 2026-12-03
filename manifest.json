@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-03T14:13:44.365343176Z",
+  "built_at": "2026-12-03T14:36:47.690462946Z",
   "inputs": [
     {
       "kind": "domains",
@@ -21,6 +21,13 @@
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.list",
       "sha256": "1026b66232b74937770793fb1f6b8079740334dde473b9c3d31af15fc020921c",
       "entries": 50
+    },
+    {
+      "kind": "domains",
+      "tag": "instagram",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/instagram.list",
+      "sha256": "e5cba6ce4fa5a0dddbd4710d9dd5b6693c249e6f5be4179401843109ecbca228",
+      "entries": 74
     },
     {
       "kind": "domains",
@@ -124,8 +131,8 @@
   "outputs": [
     {
       "name": "geosite.dat",
-      "sha256": "eec2997006976ac273e1c1e33934658092d19e80f99dbc6dea90df638dd96f3c",
-      "bytes": 60388524
+      "sha256": "8ed44b2ae5d275c7962cb5e04f212c8e5f1726fafc3830544119ec6f23605f98",
+      "bytes": 60390208
     },
     {
       "name": "geoip.dat",
