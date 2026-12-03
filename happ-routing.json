@@ -28,6 +28,7 @@
     "geosite:ai",
     "geosite:ai-cn",
     "geosite:gemini",
+    "geosite:instagram",
     "geosite:youtube",
     "geosite:twitter",
     "geosite:tiktok",
@@ -87,8 +88,8 @@
   "ProxyIp": [
     "geoip:twitter",
     "geoip:telegram",
-    "geoip:cloudflare",
     "geoip:rkn-ip"
+],
   ],
   "BlockSites": [],
   "BlockIp": [],
