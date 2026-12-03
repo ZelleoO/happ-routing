@@ -181671,6 +181671,7 @@
 +.ach1evement.site
 +.ach1evement.xyz
 +.achaplyuk.ru
++.achat-followers-instagram.com
 +.achat-groupe-calculatrice.com
 +.achat4kamas.com
 +.achbjj.ru
@@ -181678,9 +181679,12 @@
 +.achdeal.com
 +.achess.ru
 +.acheter-drogue-en-ligne.com
++.acheter-followers-instagram.com
 +.achetercocaineparis.com
++.acheterdesfollowersinstagram.com
 +.acheterdrogues.com
 +.acheterducannabis.fr
++.acheterfollowersinstagram.com
 +.achetermethcristaux.com
 +.achfglavrybvod.su
 +.achgrum-lzd.top
@@ -282699,6 +282703,7 @@
 +.booksreed.ru
 +.booksrelax.com
 +.booksru.org
++.bookstagram.com
 +.booksto.ru
 +.bookstoremaps.com
 +.bookstoru.ru
@@ -297536,6 +297541,7 @@
 +.carsprofit.ru
 +.carsprokat.ru
 +.carspropertyclub.com
++.carstagram.com
 +.carsters9.pro
 +.carstvo-padalschikoov-lordfilm.ru
 +.carstvoo-lordfilm.ru
@@ -368950,6 +368956,7 @@
 +.chickorico.ru
 +.chickpass.com
 +.chickpassnetwork.com
++.chickstagram.com
 +.chicksy.ru
 +.chickteases.com
 +.chicktrendz.com
@@ -555856,6 +555863,8 @@
 +.grapeswinecafespb.com
 +.grapewinebar.ru
 +.grapewineclub.ru
++.graph-fallback.instagram.com
++.graph.instagram.com
 +.graph.org
 +.graphcapitals.com
 +.graphexempt.lol
@@ -580231,6 +580240,7 @@
 +.ig-online.ru
 +.ig-space.com
 +.ig.com
++.ig.me
 +.ig0.buzz
 +.ig0.ru
 +.ig5.casino
@@ -580263,6 +580273,7 @@
 +.igbmarkets.com
 +.igboshrine.com
 +.igc.casino
++.igcdn.com
 +.igdirescortjok.com
 +.igdz.ru
 +.igdz1.ru
@@ -582330,6 +582341,7 @@
 +.igryvulcana.com
 +.igrywinx.su
 +.igryxa.ru
++.igsonar.com
 +.igsu-amp.beauty
 +.igsu-amp.best
 +.igsu-amp.bond
@@ -582392,6 +582404,7 @@
 +.igtrade.capital
 +.igtrus.com
 +.igts.com
++.igtv.com
 +.iguana-spb.ru
 +.iguana58.ru
 +.iguanainlet.space
@@ -584975,8 +584988,10 @@
 +.imsdigitais.com
 +.imsec2019.info
 +.imsporty.ru
++.imstagram.com
 +.imsuccessbuddy.com
 +.imt-lordfilm.ru
++.imtagram.com
 +.imtcenter.ru
 +.imtcontest.ru
 +.imterstellar-19ku5h.com
@@ -588178,6 +588193,7 @@
 +.insta.kim
 +.insta.trade
 +.insta4xbroker.com
++.instaadder.com
 +.instaassistant.ru
 +.instaautoinvest.com
 +.instabestoption.com
@@ -588185,6 +588201,7 @@
 +.instabotomania.ru
 +.instabur.ru
 +.instacasino.com
++.instachecker.com
 +.instachess.ru
 +.instacorvexai.org
 +.instadepot.ru
@@ -588192,11 +588209,13 @@
 +.instadividend.com
 +.instadividends.com
 +.instaefx.com
++.instafallow.com
 +.instafinancialcapital.com
 +.instafincenter.com
 +.instafixdeals.com
 +.instafixincome.com
 +.instaflower.ru
++.instafollower.com
 +.instaforex-pro.com
 +.instaforex.com
 +.instaforex.me
@@ -588221,11 +588240,47 @@
 +.instafxreal.com
 +.instafxstar.com
 +.instafxtrends.com
++.instagainer.com
++.instagda.com
++.instagify.com
 +.instaglobalfx.com
 +.instaglobe.net
++.instagmania.com
++.instagor.com
++.instagram-brand.com
 +.instagram-buy.ru
++.instagram-engineering.com
++.instagram-help.com
++.instagram-press.com
++.instagram-press.net
 +.instagram.com
 +.instagram99.ru
++.instagramci.com
++.instagramcn.com
++.instagramdi.com
++.instagramhashtags.net
++.instagramhilecim.com
++.instagramhilesi.org
++.instagramium.com
++.instagramizlenme.com
++.instagramkusu.com
++.instagramlogin.com
++.instagramm.com
++.instagramn.com
++.instagrampartners.com
++.instagramphoto.com
++.instagramq.com
++.instagramsepeti.com
++.instagramtakipcisatinal.net
++.instagramtakiphilesi.com
++.instagramtips.com
++.instagramtr.com
++.instagran.com
++.instagranm.com
++.instagrem.com
++.instagrm.com
++.instagtram.com
++.instagy.com
 +.instahacker.me
 +.instahdrezka.com
 +.instahostel.ru
@@ -588252,6 +588307,7 @@
 +.instalmoons.com
 +.instamar.ru
 +.instamarkets.io
++.instamgram.com
 +.instamun.ru
 +.instance-now.com
 +.instanceeddancees.pro
@@ -588263,6 +588319,7 @@
 +.instanceesstaticsing.pro
 +.instanceingsemesteres.pro
 +.instandroid.ru
++.instangram.com
 +.instant-10-imovax.com
 +.instant-1sanorex.com
 +.instant-20-daypro.com
@@ -588504,6 +588561,7 @@
 +.instantsthoughsing.pro
 +.instantsthoughss.pro
 +.instantstocksystem.com
++.instanttelegram.com
 +.instanttrade.net
 +.instantv6-avapro.com
 +.instantv6avapro-tech.com
@@ -588521,6 +588579,7 @@
 +.instaocash.com
 +.instaoffice.ru
 +.instapathvpn.digital
++.instaplayer.net
 +.instaplus.me
 +.instaprofitone.com
 +.instaproincome.com
@@ -588536,6 +588595,7 @@
 +.instasoft.su
 +.instaspincasinofrance.com
 +.instaspot.net
++.instastyle.tv
 +.instatrade.com
 +.instatrade.org
 +.instatrade.pro
@@ -588564,6 +588624,7 @@
 +.instewindw.pro
 +.instfenix.ru
 +.instgame.pro
++.instgram.com
 +.instinct-game.ru
 +.instinvest.online
 +.instis.ru
@@ -588704,6 +588765,8 @@
 +.intabak-optom.ru
 +.intabak.ru
 +.intagold.ru
++.intagram.com
++.intagrm.com
 +.intal8x.com
 +.intalek.com
 +.intaliz.ru
@@ -589743,6 +589806,7 @@
 +.intfilm.online
 +.intgolod.ru
 +.intgolos.ru
++.intgram.com
 +.intgrowzz.top
 +.inthaend.online
 +.inthailand.ru
@@ -646057,6 +646121,7 @@
 +.kingspanaly.live
 +.kingsrocknamier-limited.org
 +.kingsroulette.com
++.kingstagram.com
 +.kingstarplayer.com
 +.kingstarspb.ru
 +.kingstd.com
@@ -725714,6 +725779,7 @@
 +.lnrsgk.ru
 +.lns.casino
 +.lnsmundra.com
++.lnstagram-help.com
 +.lnteractiveworld.com
 +.lnvestmens.ru
 +.lnwc.team
@@ -904130,6 +904196,7 @@
 +.onilova.ru
 +.onindiansex.com
 +.onino-play11.ru
++.oninstagram.com
 +.oninve.space
 +.oninve.store
 +.onion-00prdk.buzz
@@ -905363,6 +905430,7 @@
 +.online-infoprava.ru
 +.online-inform-prava.online
 +.online-informprava.online
++.online-instagram.com
 +.online-invest-russia.ru
 +.online-izzi-casino.top
 +.online-izzi-casino1.top
@@ -907003,6 +907071,7 @@
 +.onlineinformprava.online
 +.onlineinformprava.ru
 +.onlineinnovation.one
++.onlineinstagram.com
 +.onlineinvestclass.site
 +.onlinej-diplomh.online
 +.onlinej-diplomh.ru
@@ -1193949,6 +1194018,7 @@
 +.theinsider.today
 +.theinsider.vip
 +.theinsider.world
++.theinstagramhack.com
 +.theintegral.ru
 +.theintereactivebk.com
 +.theinteres.ru
@@ -1330080,6 +1330150,7 @@
 +.web-gpt.ru
 +.web-ildev.ru
 +.web-individualka.com
++.web-instagram.net
 +.web-irinamarty.ru
 +.web-korobka1.ru
 +.web-korobka2.ru
@@ -1339915,6 +1339986,7 @@
 +.wwwhewlettpackard.ru
 +.wwwhomecredit.ru
 +.wwwin.ru
++.wwwinstagram.com
 +.wwwinterfax.ru
 +.wwwjoycom.ru
 +.wwwk-medicine.ru

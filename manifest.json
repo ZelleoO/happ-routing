@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-03T14:36:47.690462946Z",
+  "built_at": "2026-12-03T14:47:51.947181995Z",
   "inputs": [
     {
       "kind": "domains",
@@ -131,13 +131,13 @@
   "outputs": [
     {
       "name": "geosite.dat",
-      "sha256": "8ed44b2ae5d275c7962cb5e04f212c8e5f1726fafc3830544119ec6f23605f98",
-      "bytes": 60390208
+      "sha256": "bff6d03ef8c44e5bcae3ba98323e1725b0194ae8fe8d651d827f8ad22636782a",
+      "bytes": 60391837
     },
     {
       "name": "geoip.dat",
-      "sha256": "d1179baad7fab14858ddebd7de4658cf6a4a362de00d4a61746ff4e0c25ef8bd",
-      "bytes": 1174504
+      "sha256": "375d8ca2f889b4db2e1d11fd82abef5368bc5f156ce520b8920b3acb03ee8454",
+      "bytes": 1165386
     },
     {
       "name": "mihomo/direct-domains.txt",
@@ -151,13 +151,13 @@
     },
     {
       "name": "mihomo/proxy-domains.txt",
-      "sha256": "a6f14aa0661da3586b1cd7b762ab5cba1f6ab2590073e3783637696dea7a837c",
-      "bytes": 26096838
+      "sha256": "6b0c29ca15bd0949d04e885fa0ad822fc6255abd030cb7790190952ec0ab303a",
+      "bytes": 26098251
     },
     {
       "name": "mihomo/proxy-ips.txt",
-      "sha256": "617a8503592b13ba2c08ccab511108137fe4814e2cf90d8c58c551058d26d30a",
-      "bytes": 980491
+      "sha256": "69f795ee78f2a3116dfe02e0ac66dfda0e0b92198a2df432b594536ffc975da4",
+      "bytes": 967808
     }
   ]
 }
