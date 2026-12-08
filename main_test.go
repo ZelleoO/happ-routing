@@ -88,8 +88,14 @@ func TestBuildRoundTripAndFailedSource(t *testing.T) {
 		switch req.URL.Path {
 		case "/domains":
 			body = "+.example.com\nexample.org\n"
+		case "/ru-domains":
+			body = "bank.example.ru\n"
 		case "/ips":
 			body = "198.51.100.8/24\n2001:db8::/32\n"
+		case "/private-ips":
+			body = "10.0.0.0/8\n"
+		case "/ru-ips":
+			body = "203.0.113.0/24\n"
 		default:
 			status = http.StatusNotFound
 		}
@@ -100,40 +106,69 @@ func TestBuildRoundTripAndFailedSource(t *testing.T) {
 	configPath := filepath.Join(root, "sources.json")
 	dist := filepath.Join(root, "dist")
 	policyPath := filepath.Join(root, "happ-routing.json")
+	northbitPolicyPath := filepath.Join(root, "northbit-routing.json")
 	writePolicy(t, policyPath, routingPolicy{
 		DirectSites: []string{"domain:alib.ru"}, ProxySites: []string{"geosite:ai"},
 		DirectIP: []string{"192.0.2.0/24"}, ProxyIP: []string{"geoip:telegram"},
 		RouteOrder: "direct-proxy-block", GlobalProxy: "false", DomainStrategy: "IPIfNonMatch",
 	})
+	northbitPolicy := []byte(`{
+		"schema_version": 1,
+		"domain_strategy": "IPIfNonMatch",
+		"api_inbound_tag": "api",
+		"api_outbound_tag": "api",
+		"direct_outbound_tag": "direct",
+		"proxy_outbound_tag": "fi-exit",
+		"block_outbound_tag": "blocked",
+		"default_outbound_tag": "fi-exit",
+		"block_protocols": ["bittorrent"],
+		"block_domain_categories": ["private"],
+		"block_ip_categories": ["private"],
+		"russia_domain_categories": ["ru-services"],
+		"russia_ip_categories": ["ru-country"]
+	}`)
+	if err := os.WriteFile(northbitPolicyPath, northbitPolicy, 0644); err != nil {
+		t.Fatal(err)
+	}
 	writeConfig := func(domainURL string) {
 		t.Helper()
-		cfg := config{Domains: []source{{Tag: "ai", URL: domainURL, Format: "mihomo"}}, IPs: []source{{Tag: "telegram", URL: base + "/ips"}}}
+		cfg := config{
+			Domains: []source{
+				{Tag: "ai", URL: domainURL, Format: "mihomo"},
+				{Tag: "ru-services", URL: base + "/ru-domains", Format: "suffix"},
+			},
+			IPs: []source{
+				{Tag: "telegram", URL: base + "/ips"},
+				{Tag: "private", URL: base + "/private-ips"},
+				{Tag: "ru-country", URL: base + "/ru-ips"},
+			},
+		}
 		data, _ := json.Marshal(cfg)
 		if err := os.WriteFile(configPath, data, 0644); err != nil {
 			t.Fatal(err)
 		}
 	}
 	writeConfig(base + "/domains")
-	if err := build(context.Background(), configPath, policyPath, dist, client); err != nil {
+	if err := build(context.Background(), configPath, policyPath, northbitPolicyPath, dist, client); err != nil {
 		t.Fatal(err)
 	}
 	var sites routercommon.GeoSiteList
 	siteData, err := os.ReadFile(filepath.Join(dist, "geosite.dat"))
-	if err != nil || proto.Unmarshal(siteData, &sites) != nil || len(sites.Entry) != 3 || sites.Entry[0].CountryCode != "AI" || len(sites.Entry[0].Domain) != 2 {
+	if err != nil || proto.Unmarshal(siteData, &sites) != nil || len(sites.Entry) != 4 || sites.Entry[0].CountryCode != "AI" || len(sites.Entry[0].Domain) != 2 {
 		t.Fatalf("geosite roundtrip: %v, %v", sites.Entry, err)
 	}
 	var ips routercommon.GeoIPList
 	ipData, err := os.ReadFile(filepath.Join(dist, "geoip.dat"))
-	if err != nil || proto.Unmarshal(ipData, &ips) != nil || len(ips.Entry) != 3 || ips.Entry[0].CountryCode != "TELEGRAM" || len(ips.Entry[0].Cidr) != 2 {
+	if err != nil || proto.Unmarshal(ipData, &ips) != nil || len(ips.Entry) != 5 || ips.Entry[0].CountryCode != "TELEGRAM" || len(ips.Entry[0].Cidr) != 2 {
 		t.Fatalf("geoip roundtrip: %v, %v", ips.Entry, err)
 	}
 	var m manifest
 	manifestData, err := os.ReadFile(filepath.Join(dist, "manifest.json"))
-	if err != nil || json.Unmarshal(manifestData, &m) != nil || len(m.Inputs) != 2 || m.Outputs[0].SHA256 != hash(siteData) || m.Outputs[1].SHA256 != hash(ipData) {
+	if err != nil || json.Unmarshal(manifestData, &m) != nil || len(m.Inputs) != 5 || m.Outputs[0].SHA256 != hash(siteData) || m.Outputs[1].SHA256 != hash(ipData) {
 		t.Fatalf("manifest: %v, %v", m, err)
 	}
 	writeConfig(base + "/missing")
-	if err := build(context.Background(), configPath, policyPath, dist, client); err == nil || !strings.Contains(err.Error(), "HTTP 404") {
+	if err := build(context.Background(), configPath, policyPath, northbitPolicyPath, dist, client); err == nil || !strings.Contains(err.Error(), "HTTP 404") {
 		t.Fatalf("expected source error, got %v", err)
 	}
 	stillThere, err := os.ReadFile(filepath.Join(dist, "geosite.dat"))
@@ -144,7 +179,7 @@ func TestBuildRoundTripAndFailedSource(t *testing.T) {
 	if err := os.WriteFile(policyPath, []byte(`{"ProxySites":["geosite:missing"]}`), 0644); err != nil {
 		t.Fatal(err)
 	}
-	if err := build(context.Background(), configPath, policyPath, dist, client); err == nil {
+	if err := build(context.Background(), configPath, policyPath, northbitPolicyPath, dist, client); err == nil {
 		t.Fatal("accepted invalid policy")
 	}
 	stillThere, err = os.ReadFile(filepath.Join(dist, "geosite.dat"))
