@@ -45,7 +45,7 @@ python3 -m json.tool /tmp/northbit-xray/routing.json
 - `blocked` — blackhole;
 - `api` — служебный маршрут Xray API.
 
-Для дополнительного fail-closed поведения разместите `fi-exit` первым элементом `outbounds`. Catch-all в routing fragment тоже направляет весь оставшийся TCP/UDP в `fi-exit`. Не добавляйте прямой fallback при ошибке FI.
+Для fail-closed поведения **обязательно** разместите `fi-exit` первым элементом `outbounds`. В routing fragment намеренно нет `network: tcp,udp` catch-all: при `IPIfNonMatch` он совпал бы на первом проходе и не позволил бы Xray проверить IP-правила во втором проходе. Если ни одно доменное или IP-правило не совпало, Xray использует первый outbound — `fi-exit`. Не добавляйте прямой fallback при ошибке FI.
 
 ## 4. Проверка и запуск
 
