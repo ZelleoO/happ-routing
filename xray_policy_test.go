@@ -66,8 +66,8 @@ func TestCompileXrayPolicyOrderAndFailClosed(t *testing.T) {
 	if got.DomainStrategy != "IPIfNonMatch" {
 		t.Fatalf("domainStrategy=%q", got.DomainStrategy)
 	}
-	if len(got.Rules) != 11 {
-		t.Fatalf("expected 11 rules, got %d", len(got.Rules))
+	if len(got.Rules) != 10 {
+		t.Fatalf("expected 10 ordered rules, got %d", len(got.Rules))
 	}
 	want := []string{"api", "blocked", "blocked", "blocked", "direct", "fi-exit", "direct", "direct", "fi-exit", "direct"}
 	for i, expected := range want {
