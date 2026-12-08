@@ -64,6 +64,11 @@
       "tag": "foreign-geoblock",
       "url": "https://raw.githubusercontent.com/Noktomezo/RussiaFancyLists/main/lists/geoblock/full-sld.lst",
       "format": "suffix"
+    },
+    {
+      "tag": "ru-services",
+      "url": "https://raw.githubusercontent.com/kyoresuas/ru-direct/release/ru-standard.domains.txt",
+      "format": "suffix"
     }
   ],
   "ips": [
@@ -86,6 +91,18 @@
     {
       "tag": "rkn-ip",
       "url": "https://raw.githubusercontent.com/Noktomezo/RussiaFancyLists/main/lists/blacklist/ipsets/full.lst"
+    },
+    {
+      "tag": "ru-country",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/ru.list"
+    },
+    {
+      "tag": "ru-services-v4",
+      "url": "https://raw.githubusercontent.com/kyoresuas/ru-direct/release/ru-standard.ipv4.txt"
+    },
+    {
+      "tag": "ru-services-v6",
+      "url": "https://raw.githubusercontent.com/kyoresuas/ru-direct/release/ru-standard.ipv6.txt"
     }
   ]
 }
