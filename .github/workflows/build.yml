@@ -13,6 +13,7 @@ on:
       - 'go.sum'
       - 'sources.json'
       - 'happ-routing.json'
+      - 'northbit-routing.json'
       - 'mihomo-rules.yaml'
       - 'scripts/**'
       - 'licenses/**'
@@ -52,12 +53,13 @@ jobs:
           go run .
           python3 scripts/profile.py
           bash scripts/mihomo.sh
-          cp LICENSE NOTICE sources.json dist/
+          cp LICENSE NOTICE sources.json northbit-routing.json dist/
           cp happ-routing.json dist/routing-policy.json
           cp -R licenses dist/
           cp README.md dist/
+          cp xray/README.md dist/xray/README.md
           cd dist
-          sha256sum geosite.dat geoip.dat happ-routing.json happ-import-link.txt manifest.json routing-policy.json mihomo-rules.yaml mihomo/*.txt mihomo/*.mrs > SHA256SUMS
+          sha256sum geosite.dat geoip.dat northbit-geosite.dat northbit-geoip.dat happ-routing.json happ-import-link.txt manifest.json routing-policy.json northbit-routing.json xray/routing.json xray/README.md mihomo-rules.yaml mihomo/*.txt mihomo/*.mrs > SHA256SUMS
       - name: Publish latest files to release branch
         if: github.event_name != 'pull_request'
         run: |
