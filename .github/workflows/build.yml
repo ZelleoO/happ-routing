@@ -106,7 +106,7 @@ jobs:
               ],
               "routing": routing,
           }
-          Path("dist/xray-test-config.json").write_text(json.dumps(config, indent=2) + "\\n")
+          Path("dist/xray-test-config.json").write_text(json.dumps(config, indent=2) + "\n")
           PY
           XRAY_LOCATION_ASSET="$asset_dir" "$asset_dir/xray" run -test -config dist/xray-test-config.json
       - name: Publish latest files to release branch
