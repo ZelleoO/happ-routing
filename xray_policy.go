@@ -153,8 +153,8 @@ func compileXrayPolicy(path string, sites *routercommon.GeoSiteList, ips *router
 		{Type: "field", IP: []string{"ext:northbit-geoip.dat:routing-direct"}, OutboundTag: p.DirectOutboundTag},
 		{Type: "field", IP: []string{"ext:northbit-geoip.dat:routing-proxy"}, OutboundTag: p.ProxyOutboundTag},
 		{Type: "field", IP: ipRefs(p.RussiaIPCategories), OutboundTag: p.DirectOutboundTag},
-		// Explicit catch-all: unmatched TCP/UDP traffic always uses FI, never DIRECT.
-		{Type: "field", Network: "tcp,udp", OutboundTag: p.DefaultOutboundTag},
+		// No network catch-all here: it would stop IPIfNonMatch's second pass.
+		// Unmatched connections use Xray's first outbound, which must be fi-exit.
 	}
 	out := xrayRoutingConfig{DomainStrategy: p.DomainStrategy, Rules: rules}
 	encoded, err := json.MarshalIndent(out, "", "  ")
