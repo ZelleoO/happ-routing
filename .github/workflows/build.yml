@@ -72,6 +72,7 @@ jobs:
           cp dist/northbit-geosite.dat dist/northbit-geoip.dat "$asset_dir/"
           python3 - <<'PY'
           import json
+          import os
           from pathlib import Path
 
           policy = json.loads(Path("dist/northbit-routing.json").read_text())
@@ -106,9 +107,9 @@ jobs:
               ],
               "routing": routing,
           }
-          Path("dist/xray-test-config.json").write_text(json.dumps(config, indent=2) + "\n")
+          (Path(os.environ["RUNNER_TEMP"]) / "xray-test-config.json").write_text(json.dumps(config, indent=2) + "\n")
           PY
-          XRAY_LOCATION_ASSET="$asset_dir" "$asset_dir/xray" run -test -config dist/xray-test-config.json
+          XRAY_LOCATION_ASSET="$asset_dir" "$asset_dir/xray" run -test -config "$RUNNER_TEMP/xray-test-config.json"
       - name: Publish latest files to release branch
         if: github.event_name != 'pull_request'
         run: |
