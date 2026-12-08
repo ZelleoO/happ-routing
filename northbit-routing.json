@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "domain_strategy": "IPIfNonMatch",
+  "api_inbound_tag": "api",
+  "api_outbound_tag": "api",
+  "direct_outbound_tag": "direct",
+  "proxy_outbound_tag": "fi-exit",
+  "block_outbound_tag": "blocked",
+  "default_outbound_tag": "fi-exit",
+  "block_protocols": ["bittorrent"],
+  "block_domain_categories": ["private"],
+  "block_ip_categories": ["private"],
+  "russia_domain_categories": ["ru-services"],
+  "russia_ip_categories": ["ru-country", "ru-services-v4", "ru-services-v6"]
+}
