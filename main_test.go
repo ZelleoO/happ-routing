@@ -90,6 +90,8 @@ func TestBuildRoundTripAndFailedSource(t *testing.T) {
 			body = "+.example.com\nexample.org\n"
 		case "/ru-domains":
 			body = "bank.example.ru\n"
+		case "/private-domains":
+			body = "local.test\n"
 		case "/ips":
 			body = "198.51.100.8/24\n2001:db8::/32\n"
 		case "/private-ips":
@@ -135,6 +137,7 @@ func TestBuildRoundTripAndFailedSource(t *testing.T) {
 		cfg := config{
 			Domains: []source{
 				{Tag: "ai", URL: domainURL, Format: "mihomo"},
+				{Tag: "private", URL: base + "/private-domains", Format: "suffix"},
 				{Tag: "ru-services", URL: base + "/ru-domains", Format: "suffix"},
 			},
 			IPs: []source{
@@ -154,7 +157,7 @@ func TestBuildRoundTripAndFailedSource(t *testing.T) {
 	}
 	var sites routercommon.GeoSiteList
 	siteData, err := os.ReadFile(filepath.Join(dist, "geosite.dat"))
-	if err != nil || proto.Unmarshal(siteData, &sites) != nil || len(sites.Entry) != 4 || sites.Entry[0].CountryCode != "AI" || len(sites.Entry[0].Domain) != 2 {
+	if err != nil || proto.Unmarshal(siteData, &sites) != nil || len(sites.Entry) != 5 || sites.Entry[0].CountryCode != "AI" || len(sites.Entry[0].Domain) != 2 {
 		t.Fatalf("geosite roundtrip: %v, %v", sites.Entry, err)
 	}
 	var ips routercommon.GeoIPList
@@ -164,7 +167,7 @@ func TestBuildRoundTripAndFailedSource(t *testing.T) {
 	}
 	var m manifest
 	manifestData, err := os.ReadFile(filepath.Join(dist, "manifest.json"))
-	if err != nil || json.Unmarshal(manifestData, &m) != nil || len(m.Inputs) != 5 || m.Outputs[0].SHA256 != hash(siteData) || m.Outputs[1].SHA256 != hash(ipData) {
+	if err != nil || json.Unmarshal(manifestData, &m) != nil || len(m.Inputs) != 6 || m.Outputs[0].SHA256 != hash(siteData) || m.Outputs[1].SHA256 != hash(ipData) {
 		t.Fatalf("manifest: %v, %v", m, err)
 	}
 	writeConfig(base + "/missing")
