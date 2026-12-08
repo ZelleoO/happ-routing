@@ -10,5 +10,8 @@ https://github.com/MetaCubeX/meta-rules-dat
 Noktomezo/RussiaFancyLists:
 https://github.com/Noktomezo/RussiaFancyLists
 
+kyoresuas/ru-direct (MIT), used for Russian service domain and IP lists:
+https://github.com/kyoresuas/ru-direct
+
 The builder uses the official V2Ray/Xray protobuf schema via the
 pinned Go module in go.mod. See upstream module licenses.
