@@ -69,7 +69,7 @@ func TestCompileXrayPolicyOrderAndFailClosed(t *testing.T) {
 	if len(got.Rules) != 11 {
 		t.Fatalf("expected 11 rules, got %d", len(got.Rules))
 	}
-	want := []string{"api", "blocked", "blocked", "blocked", "direct", "fi-exit", "direct", "direct", "fi-exit", "direct", "fi-exit"}
+	want := []string{"api", "blocked", "blocked", "blocked", "direct", "fi-exit", "direct", "direct", "fi-exit", "direct"}
 	for i, expected := range want {
 		if got.Rules[i].OutboundTag != expected {
 			t.Errorf("rule %d outbound=%q want %q", i, got.Rules[i].OutboundTag, expected)
@@ -78,11 +78,10 @@ func TestCompileXrayPolicyOrderAndFailClosed(t *testing.T) {
 	if got.Rules[0].InboundTag[0] != "api" {
 		t.Fatal("3x-ui API route missing")
 	}
-	if got.Rules[10].Network != "tcp,udp" {
-		t.Fatal("missing TCP/UDP catch-all")
-	}
-	if got.Rules[10].OutboundTag != "fi-exit" {
-		t.Fatal("catch-all is not fail-closed to FI")
+	// Do not append a TCP/UDP catch-all: IPIfNonMatch needs the no-match
+	// first pass in order to evaluate IP rules during its second pass.
+	if got.Rules[len(got.Rules)-1].IP[0] != "ext:northbit-geoip.dat:ru-country" {
+		t.Fatal("expected the final explicit rule to be the Russian IP list")
 	}
 	if got.Rules[4].Domain[0] != "ext:northbit-geosite.dat:routing-direct" ||
 		got.Rules[5].Domain[0] != "ext:northbit-geosite.dat:routing-proxy" {
