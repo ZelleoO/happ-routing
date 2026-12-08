@@ -60,6 +60,55 @@ jobs:
           cp xray/README.md dist/xray/README.md
           cd dist
           sha256sum geosite.dat geoip.dat northbit-geosite.dat northbit-geoip.dat happ-routing.json happ-import-link.txt manifest.json routing-policy.json northbit-routing.json xray/routing.json xray/README.md mihomo-rules.yaml mihomo/*.txt mihomo/*.mrs > SHA256SUMS
+      - name: Validate routing with Xray 26.11.9
+        run: |
+          xray_zip="$RUNNER_TEMP/xray-linux-64.zip"
+          asset_dir="$RUNNER_TEMP/xray-assets"
+          curl --fail --location --retry 3 https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-64.zip -o "$xray_zip"
+          echo "b651f7e1d9966ee2c1b1ee1bf8b52c72771824d3065dce96bbc8bcc19ed95f82  $xray_zip" | sha256sum --check
+          mkdir -p "$asset_dir"
+          unzip -q "$xray_zip" -d "$asset_dir"
+          chmod +x "$asset_dir/xray"
+          cp dist/northbit-geosite.dat dist/northbit-geoip.dat "$asset_dir/"
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          policy = json.loads(Path("dist/northbit-routing.json").read_text())
+          routing = json.loads(Path("dist/xray/routing.json").read_text())
+          assert policy["default_outbound_tag"] == policy["proxy_outbound_tag"]
+          config = {
+              "log": {"loglevel": "warning"},
+              "api": {
+                  "tag": policy["api_outbound_tag"],
+                  "services": ["HandlerService", "LoggerService"],
+              },
+              "inbounds": [
+                  {
+                      "listen": "127.0.0.1",
+                      "port": 62789,
+                      "protocol": "dokodemo-door",
+                      "tag": policy["api_inbound_tag"],
+                      "settings": {"address": "127.0.0.1"},
+                  },
+                  {
+                      "listen": "127.0.0.1",
+                      "port": 10809,
+                      "protocol": "socks",
+                      "tag": "northbit-test-in",
+                      "settings": {"auth": "noauth", "udp": True},
+                  },
+              ],
+              "outbounds": [
+                  {"protocol": "freedom", "settings": {}, "tag": policy["default_outbound_tag"]},
+                  {"protocol": "freedom", "settings": {}, "tag": policy["direct_outbound_tag"]},
+                  {"protocol": "blackhole", "settings": {}, "tag": policy["block_outbound_tag"]},
+              ],
+              "routing": routing,
+          }
+          Path("dist/xray-test-config.json").write_text(json.dumps(config, indent=2) + "\\n")
+          PY
+          XRAY_LOCATION_ASSET="$asset_dir" "$asset_dir/xray" run -test -config dist/xray-test-config.json
       - name: Publish latest files to release branch
         if: github.event_name != 'pull_request'
         run: |
