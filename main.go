@@ -65,13 +65,13 @@ type fetched struct {
 func main() {
 	ctx, cancel := context.WithTimeout(context.Background(), 5*time.Minute)
 	defer cancel()
-	if err := build(ctx, "sources.json", "happ-routing.json", "dist", &http.Client{Timeout: 3 * time.Minute}); err != nil {
+	if err := build(ctx, "sources.json", "happ-routing.json", "northbit-routing.json", "dist", &http.Client{Timeout: 3 * time.Minute}); err != nil {
 		fmt.Fprintln(os.Stderr, err)
 		os.Exit(1)
 	}
 }
 
-func build(ctx context.Context, configPath, policyPath, dist string, client *http.Client) error {
+func build(ctx context.Context, configPath, policyPath, northbitPolicyPath, dist string, client *http.Client) error {
 	configData, err := os.ReadFile(configPath)
 	if err != nil {
 		return err
@@ -139,6 +139,11 @@ func build(ctx context.Context, configPath, policyPath, dist string, client *htt
 	if err != nil {
 		return err
 	}
+	xrayRouting, err := compileXrayPolicy(northbitPolicyPath, sites, ips)
+	if err != nil {
+		return fmt.Errorf("Northbit Xray policy: %w", err)
+	}
+	rulesets["xray/routing.json"] = xrayRouting
 	marshal := proto.MarshalOptions{Deterministic: true}
 	geosite, err := marshal.Marshal(sites)
 	if err != nil {
@@ -148,6 +153,9 @@ func build(ctx context.Context, configPath, policyPath, dist string, client *htt
 	if err != nil {
 		return err
 	}
+	// Publish isolated Northbit geodata files for Xray's ext: loader.
+	rulesets["northbit-geosite.dat"] = geosite
+	rulesets["northbit-geoip.dat"] = geoip
 	m := manifest{BuiltAt: time.Now().UTC(), Inputs: records, Outputs: []outputRecord{
 		{"geosite.dat", hash(geosite), len(geosite)},
 		{"geoip.dat", hash(geoip), len(geoip)},
@@ -172,6 +180,9 @@ func build(ctx context.Context, configPath, policyPath, dist string, client *htt
 	}
 	defer os.RemoveAll(staged)
 	if err := os.MkdirAll(filepath.Join(staged, "mihomo"), 0755); err != nil {
+		return err
+	}
+	if err := os.MkdirAll(filepath.Join(staged, "xray"), 0755); err != nil {
 		return err
 	}
 	if err := os.MkdirAll(filepath.Join(staged, "sources", "domains"), 0755); err != nil {
