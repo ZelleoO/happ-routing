@@ -1,18 +1,18 @@
 {
-  "built_at": "2026-12-11T04:49:38.477625537Z",
+  "built_at": "2026-12-12T04:41:49.733807298Z",
   "inputs": [
     {
       "kind": "domains",
       "tag": "ai",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list",
-      "sha256": "16fc2bc659a8dcb1558e9614cb934c589cbbee0fee2b40495378e901664c1167",
+      "sha256": "66d729d1503dbb303ff92a08dbd9389e4e753e3a5f064094b7b890b79e49862f",
       "entries": 229
     },
     {
       "kind": "domains",
       "tag": "ai-cn",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-cn.list",
-      "sha256": "3b39af9f45de5c8056febb47fdb5538a6f1c835d934069e13b2ddc28679d8a4f",
+      "sha256": "7b1e4aee62a999820fab6f4a8750ab5589327bb531a1520fa9335209e3054059",
       "entries": 131
     },
     {
@@ -82,8 +82,8 @@
       "kind": "domains",
       "tag": "rkn-domains",
       "url": "https://raw.githubusercontent.com/Noktomezo/RussiaFancyLists/main/lists/blacklist/domains/full-sld.lst",
-      "sha256": "691bbff20a5303da769a8ed26d58562f6fa536cd3a266f6445102005c4afb170",
-      "entries": 1374165
+      "sha256": "edcd1b4fc4696feaa835c5b878606955f3157790c4f9f9b60120fe8d12864abe",
+      "entries": 1376796
     },
     {
       "kind": "domains",
@@ -124,20 +124,20 @@
       "kind": "ips",
       "tag": "rkn-ip",
       "url": "https://raw.githubusercontent.com/Noktomezo/RussiaFancyLists/main/lists/blacklist/ipsets/full.lst",
-      "sha256": "636624ee92dcd52673b83737a40c870c492d96e14e44ab0e75e10c4602ee470e",
-      "entries": 57772
+      "sha256": "32d306deb6ffd8cded7a16b688f78eaa79c9ef32e240146080d4fc41a69385f9",
+      "entries": 57876
     }
   ],
   "outputs": [
     {
       "name": "geosite.dat",
-      "sha256": "5a90d07ec07ab7f67a77271f4b2ea2ba06fb34c22fd399843a8880b4767d8e79",
-      "bytes": 60907329
+      "sha256": "9a780109417e4b706817eafd027f4e27589dcebef979da7e3b9e7d06824e9fad",
+      "bytes": 61023391
     },
     {
       "name": "geoip.dat",
-      "sha256": "b45f0b9d8640bec3ffedf53237cd530b5826658fc71c265bb648fe06ddd8c5ae",
-      "bytes": 1166956
+      "sha256": "7baf734bb30cf51510f920d20e6105aa06133dfadb6144574734f87eaf15176f",
+      "bytes": 1169036
     },
     {
       "name": "mihomo/direct-domains.txt",
@@ -151,13 +151,13 @@
     },
     {
       "name": "mihomo/proxy-domains.txt",
-      "sha256": "ef98cae705c8e19e470dc4aed2d49228b67727c28032afe00f5f1f1fd823c179",
-      "bytes": 26319552
+      "sha256": "252df7bd036b2bea6de06ceb570cc3abbc8fa9d9bde8b0d75b5efdf8cfd5f04e",
+      "bytes": 26369690
     },
     {
       "name": "mihomo/proxy-ips.txt",
-      "sha256": "4d15f71688a4886d0249cfe01fe8883548b71e54a09ff5df6cd310fab7304c82",
-      "bytes": 965970
+      "sha256": "3d3b2bca03a83d0a89f843456214f5fc09e8dd88c3fa12bec7982d1dcd2eea43",
+      "bytes": 968582
     }
   ]
 }
