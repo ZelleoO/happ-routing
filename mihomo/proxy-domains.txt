@@ -587094,6 +587094,7 @@
 +.hivihie3.ru
 +.hivix.site
 +.hivlove.ru
++.hivoice.cn
 +.hivor.top
 +.hivperm.ru
 +.hivpolicy.ru
@@ -675820,6 +675821,7 @@
 +.klinespeak.com
 +.klinf.ru
 +.kling-ai.com
++.kling.ai
 +.klingai.com
 +.klinic-online.ru
 +.klinic-spravka.info
@@ -835284,6 +835286,7 @@
 +.marvilcasino.xyz
 +.marvinheemeyer.ru
 +.marvinvmarshall.com
++.marvis.qq.com
 +.marvk.ru
 +.marvvals-lordfilm.ru
 +.marvvel-lordfillms.ru
@@ -864416,6 +864419,8 @@
 +.mimlink.ru
 +.mimmoevaleria.com
 +.mimnfcot.info
++.mimo.mi.com
++.mimo.xiaomi.com
 +.mimobail.ru
 +.mimora.best
 +.mimosabarkstore.com
@@ -1202890,6 +1202895,7 @@
 +.stepforyou.beauty
 +.stepforyou.click
 +.stepforyou.quest
++.stepfun.com
 +.stepfuture.digital
 +.stepfuture.icu
 +.stepgames.ru
@@ -1254215,6 +1254221,7 @@
 +.unislim.ru
 +.unisoccer.ru
 +.unisoncraft.ru
++.unisound.com
 +.unisov-service.ru
 +.unispaceinvest.com
 +.unisprom.ru
@@ -1365760,6 +1365767,7 @@
 +.wentiso.top
 +.wentworth-lordserial.ru
 +.wentworths-lordserial.ru
++.wenxin.baidu.com
 +.wenying8.com
 +.wenywia8.pro
 +.wenzhoumusa.ru
@@ -1381773,7 +1381781,6 @@
 +.yiwume.ru
 +.yiwustartgroup.ru
 +.yiwuyijin.net
-+.yiyan.baidu.com
 +.yiz.casino
 +.yj-lordfilm.ru
 +.yj6.casino
@@ -1383665,6 +1383672,7 @@
 +.yuntur-astana.kz
 +.yunuskent.com
 +.yunuskussiev.ru
++.yunzhisheng.cn
 +.yuo77.top
 +.yuom.ru
 +.yup.casino

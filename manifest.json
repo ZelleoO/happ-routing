@@ -1,19 +1,19 @@
 {
-  "built_at": "2026-12-20T03:49:30.67196204Z",
+  "built_at": "2026-12-21T04:00:39.20748666Z",
   "inputs": [
     {
       "kind": "domains",
       "tag": "ai",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list",
-      "sha256": "2873e605c1ee07a186adf0b154b222941d41f1942769e26ed519622ea3b934c3",
-      "entries": 249
+      "sha256": "33d1b264b2ed7e30ba990fb353d4fe7265c7f2d8adab4d2cb7070cfcde9b62ad",
+      "entries": 250
     },
     {
       "kind": "domains",
       "tag": "ai-cn",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-cn.list",
-      "sha256": "94b80586dd31b809c6cb502db6de08f96d187257082e2abdbd28c0ed5bc8fdd4",
-      "entries": 133
+      "sha256": "69fcf40eeac98d3fbeec8d966616762fa7b118133048504821d88b0b2c9cc642",
+      "entries": 140
     },
     {
       "kind": "domains",
@@ -131,8 +131,8 @@
   "outputs": [
     {
       "name": "geosite.dat",
-      "sha256": "36b50e1567bc7f340790cb0ae36c65f705c08d46c32552b05cb30f1a8a2fb05e",
-      "bytes": 61876469
+      "sha256": "58d501cd09b60d353f950289f325300bf8cd4856d195e13aa3f5bf1239512c21",
+      "bytes": 61876755
     },
     {
       "name": "geoip.dat",
@@ -151,8 +151,8 @@
     },
     {
       "name": "mihomo/proxy-domains.txt",
-      "sha256": "c58e1e2e2fa656be283017efc5439b539ea809a674983f7d5228453bb74d0cc8",
-      "bytes": 26735304
+      "sha256": "fd1ee84cd9c560d7e021ff994b4081eee6d4c0010080cef109e66e5054b8e642",
+      "bytes": 26735423
     },
     {
       "name": "mihomo/proxy-ips.txt",
