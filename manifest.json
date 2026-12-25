@@ -1,53 +1,53 @@
 {
-  "built_at": "2026-12-24T03:58:20.531615084Z",
+  "built_at": "2026-12-25T03:59:23.212059753Z",
   "inputs": [
     {
       "kind": "domains",
       "tag": "ai",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list",
-      "sha256": "a8e4b6afb054e82360fc02cfa77e4d0be0917022b959b8c1396157390d4cdb43",
-      "entries": 250
+      "sha256": "ac3d120373edd73fcb90e49b564b7e8038d1ccbe32f51232c3d277e505f9d253",
+      "entries": 253
     },
     {
       "kind": "domains",
       "tag": "ai-cn",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-cn.list",
-      "sha256": "8bc296726af236eeec5839d7ac2b4e30bcffb54962bd4b4b6caa4afdcb7d17cf",
+      "sha256": "4f6fbecaddf2278254ee852cb37ffdc73e202ed89e819d10b6970d2a79bd78ba",
       "entries": 140
     },
     {
       "kind": "domains",
       "tag": "gemini",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.list",
-      "sha256": "e444b89cc9b7db9a29d57d4efc8c81c1720178847ff5060edfe53c6e02958edf",
-      "entries": 58
+      "sha256": "bb7fed38606b00fbdd305cf6aec591efa9674dabef594ea591d8c7eca461f866",
+      "entries": 61
     },
     {
       "kind": "domains",
       "tag": "instagram",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/instagram.list",
-      "sha256": "e5cba6ce4fa5a0dddbd4710d9dd5b6693c249e6f5be4179401843109ecbca228",
+      "sha256": "4ed84fafc175b0a941a6d1153141defcceb53c62cf203bb225a86ed221223952",
       "entries": 74
     },
     {
       "kind": "domains",
       "tag": "youtube",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list",
-      "sha256": "d84abbe27a7acddbe1b01138845f73dea54e97203caff143fa92ea99e5e788fa",
+      "sha256": "f49ac374f30def59e3265156447309953b8bae7a25ae9694eafeec434f85b9b1",
       "entries": 179
     },
     {
       "kind": "domains",
       "tag": "twitter",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitter.list",
-      "sha256": "7bc17d19d2fa089b36993e56275eb0eb7355963f3e90a711364086442fd369c0",
+      "sha256": "19b75e8e4e1ab03d4cfb3acf69fcb7c4def7a2eb915cfd16e1acd69ee5dbb91e",
       "entries": 24
     },
     {
       "kind": "domains",
       "tag": "tiktok",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.list",
-      "sha256": "5da713785d488fd53a761fcd24dec192d18f2b7f92eed79e05b35e0912c74ab6",
+      "sha256": "ec31533b1af61befaa7201b608cb9edefa74fe1ff11925d8a822868751ad6045",
       "entries": 40
     },
     {
@@ -61,29 +61,29 @@
       "kind": "domains",
       "tag": "cloudflare",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare.list",
-      "sha256": "f0b3b2c6dcbcd3f6e52fb8c3fc955dfe189cada562567f019b1e1d5d35b76aba",
+      "sha256": "2787cd79176f1a7851df58a5dcfbb65b73159d3590abcd0b1ae178d8f46ea2cc",
       "entries": 76
     },
     {
       "kind": "domains",
       "tag": "kinopub",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/kinopub.list",
-      "sha256": "87b0456cd9d08a55fffc9e566c76259b4326f299b78c7b4ee207650c54d5aa4f",
+      "sha256": "9c4ef8e8f560ab87965ba5278bad04ddf62d21d9013947a3c3cc26c636e5ea70",
       "entries": 18
     },
     {
       "kind": "domains",
       "tag": "private",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.list",
-      "sha256": "db9b2da8d7e90f09e183dcde096f72adaacd8de21e0f09d364b413085ecb7b57",
+      "sha256": "96cc92e8f14f7dfe47f34c4fb1699e27f5a0d4fb2b3ca9d8b057bcdce68c1ddc",
       "entries": 132
     },
     {
       "kind": "domains",
       "tag": "rkn-domains",
       "url": "https://raw.githubusercontent.com/Noktomezo/RussiaFancyLists/main/lists/blacklist/domains/full-sld.lst",
-      "sha256": "909e5576667d035085ae6c5c37db7c82a1f199d851e4470b8b5dc1d9c6ec3235",
-      "entries": 1399983
+      "sha256": "053e795e0b5750aceafafb44dda56b3312432595453c277df8a64d4f04b33646",
+      "entries": 1408361
     },
     {
       "kind": "domains",
@@ -124,20 +124,20 @@
       "kind": "ips",
       "tag": "rkn-ip",
       "url": "https://raw.githubusercontent.com/Noktomezo/RussiaFancyLists/main/lists/blacklist/ipsets/full.lst",
-      "sha256": "70be88090f8f728624eb08525d3e53f0e84640a9ff24b5b639ce642ed4ee2040",
-      "entries": 58020
+      "sha256": "797c1d14b80761bcef6ca2e42a1213ba8c096eef3ee6f2a3af0addc19f9194d4",
+      "entries": 58372
     }
   ],
   "outputs": [
     {
       "name": "geosite.dat",
-      "sha256": "70b7ca7e8f65fb1a3fc82b910869ea586503511c2288ebcc1339c9cfcba9c933",
-      "bytes": 62003457
+      "sha256": "965a8a274ae1552f5373b0a6ce68a37f42f949ca96c4de15b7e99063b8b70e95",
+      "bytes": 62344338
     },
     {
       "name": "geoip.dat",
-      "sha256": "796c975c70d7d33266ede1889858442228149a444393bb0b7945a9a55978a3c1",
-      "bytes": 1172066
+      "sha256": "bf807eef60d34e06551e21e3b8bdc3eee746bb203f9c2f6b81a24bef943d4e98",
+      "bytes": 1179106
     },
     {
       "name": "mihomo/direct-domains.txt",
@@ -151,13 +151,13 @@
     },
     {
       "name": "mihomo/proxy-domains.txt",
-      "sha256": "29c99ac98d902515fb21444d83c68e13e678bcc18d6a9d35d3255a1c8c17dcc5",
-      "bytes": 26789891
+      "sha256": "ff816daba6e2c1ca7c3d8469466b9ea1d780675d85e1b04173d75acd7bba29db",
+      "bytes": 26935113
     },
     {
       "name": "mihomo/proxy-ips.txt",
-      "sha256": "5198a158f98518661a412683e845d9263c0687f5c72087e14859f18c4f504844",
-      "bytes": 972135
+      "sha256": "ef95d7450a53c4e56c012721eeb927480386f88626d13e61c62bf74f3a9d9efa",
+      "bytes": 977716
     }
   ]
 }
