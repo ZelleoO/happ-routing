@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-25T03:59:23.212059753Z",
+  "built_at": "2026-12-26T03:54:14.293537958Z",
   "inputs": [
     {
       "kind": "domains",
@@ -124,8 +124,8 @@
       "kind": "ips",
       "tag": "rkn-ip",
       "url": "https://raw.githubusercontent.com/Noktomezo/RussiaFancyLists/main/lists/blacklist/ipsets/full.lst",
-      "sha256": "797c1d14b80761bcef6ca2e42a1213ba8c096eef3ee6f2a3af0addc19f9194d4",
-      "entries": 58372
+      "sha256": "d3d31e7279ef3769d8aa75abc9c24f0f1e13c4e20cd315c5472ba85e7617d9e9",
+      "entries": 58351
     }
   ],
   "outputs": [
@@ -136,8 +136,8 @@
     },
     {
       "name": "geoip.dat",
-      "sha256": "bf807eef60d34e06551e21e3b8bdc3eee746bb203f9c2f6b81a24bef943d4e98",
-      "bytes": 1179106
+      "sha256": "74e1120729e8eebb50a4694738ed500ed3333fdd6a440bca937fca5c7c49f718",
+      "bytes": 1178686
     },
     {
       "name": "mihomo/direct-domains.txt",
@@ -156,8 +156,8 @@
     },
     {
       "name": "mihomo/proxy-ips.txt",
-      "sha256": "ef95d7450a53c4e56c012721eeb927480386f88626d13e61c62bf74f3a9d9efa",
-      "bytes": 977716
+      "sha256": "a8c6cebbf6709df63035bc94ebc338c1d863179a015ce7604b01940ec9618186",
+      "bytes": 977360
     }
   ]
 }
