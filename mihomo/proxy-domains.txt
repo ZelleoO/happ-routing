@@ -877236,6 +877236,7 @@
 +.mnogojalob.ru
 +.mnogokinahd.fun
 +.mnogokinahd.online
++.mnogokinatv.online
 +.mnogokino.club
 +.mnogokino.xyz
 +.mnogoklassniki.ru
@@ -1096160,6 +1096161,7 @@
 +.rainbow-syndrome.org
 +.rainbow-web.ru
 +.rainbow.bet
++.rainbow6.com
 +.rainbowbhutan.org
 +.rainbowbingo.com
 +.rainbowbird.ru
@@ -1215558,6 +1215560,7 @@
 +.steklotorgopt.ru
 +.steklozerkala34.ru
 +.steklyannaya-banka.ru
++.stel.com
 +.stela-154.ru
 +.stela-pro.ru
 +.stela-volna-casino.club
@@ -1216210,6 +1216213,7 @@
 +.stishariki.ru
 +.stitch-blank.space
 +.stitch-master.ru
++.stitch.google.com
 +.stitch.withgoogle.com
 +.stitchdata.ink
 +.stitichsports.com
@@ -1382196,7 +1382200,6 @@
 +.widagou3.pro
 +.widaqei1.pro
 +.widatee.info
-+.wide-youtube.l.google.com
 +.widebarkish.com
 +.wideblametortoisebehave.click
 +.widebud.com
@@ -1398389,7 +1398392,6 @@
 +.youtube-syncrix.top
 +.youtube-trunkify.top
 +.youtube-trunkora.top
-+.youtube-ui.l.google.com
 +.youtube-vlanify.top
 +.youtube-vpn.cfd
 +.youtube-wallix.top
@@ -1398416,11 +1398418,16 @@
 +.youtube.co.id
 +.youtube.co.il
 +.youtube.co.in
++.youtube.co.it
 +.youtube.co.jp
 +.youtube.co.ke
 +.youtube.co.kr
 +.youtube.co.ma
++.youtube.co.me
++.youtube.co.ni
++.youtube.co.nl
 +.youtube.co.nz
++.youtube.co.rs
 +.youtube.co.th
 +.youtube.co.tz
 +.youtube.co.ug
@@ -1398438,6 +1398445,7 @@
 +.youtube.com.br
 +.youtube.com.by
 +.youtube.com.co
++.youtube.com.cy
 +.youtube.com.do
 +.youtube.com.ec
 +.youtube.com.ee
@@ -1398451,6 +1398459,7 @@
 +.youtube.com.hr
 +.youtube.com.jm
 +.youtube.com.jo
++.youtube.com.kh
 +.youtube.com.kw
 +.youtube.com.lb
 +.youtube.com.lv
@@ -1398483,17 +1398492,19 @@
 +.youtube.cz
 +.youtube.de
 +.youtube.dk
++.youtube.ec
 +.youtube.ee
 +.youtube.es
 +.youtube.fi
 +.youtube.fr
 +.youtube.ge
-+.youtube.googleapis.com
 +.youtube.gr
 +.youtube.gt
 +.youtube.hk
++.youtube.hn
 +.youtube.hr
 +.youtube.hu
++.youtube.id
 +.youtube.ie
 +.youtube.in
 +.youtube.iq
@@ -1398504,6 +1398515,7 @@
 +.youtube.kr
 +.youtube.kz
 +.youtube.la
++.youtube.li
 +.youtube.lk
 +.youtube.lt
 +.youtube.lu
@@ -1398546,10 +1398558,10 @@
 +.youtube.uy
 +.youtube.vn
 +.youtube4.ru
++.youtubebrandcast.com
 +.youtubecom.ru
 +.youtubedownload.pro
 +.youtubeeducation.com
-+.youtubeembeddedplayer.googleapis.com
 +.youtubefanfest.com
 +.youtubegaming.com
 +.youtubegay.net
@@ -1398559,7 +1398571,6 @@
 +.youtubego.com.br
 +.youtubego.id
 +.youtubego.in
-+.youtubei.googleapis.com
 +.youtubeizleindir.org
 +.youtubekids-film.site
 +.youtubekids.com
@@ -1398567,6 +1398578,7 @@
 +.youtubemobilesupport.com
 +.youtubemonster.ru
 +.youtubemoriarty.com
++.youtubemusic.com
 +.youtubeprime.com
 +.youtuber-vpn.com
 +.youtuberepeater.com
@@ -1398574,6 +1398586,7 @@
 +.youtubeserial.site
 +.youtubeserialy.site
 +.youtubetomp3.world
++.youtubetv.com
 +.youtubeunblocked.live
 +.youtubevanceds.net
 +.youtubevideos.ru
@@ -1414403,12 +1414416,14 @@ geminiweb-pa.clients.google.com
 geminiweb-pa.clients6.google.com
 generativelanguage.googleapis.com
 http-intake.logs.us5.datadoghq.com
+jnn-pa.googleapis.com
 labstailwind.pa.googleapis.com
 notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
 o1158394.ingest.us.sentry.io
 o207216.ingest.sentry.io
 o207216.ingest.us.sentry.io
+o30969.ingest.us.sentry.io
 o33249.ingest.sentry.io
 o33249.ingest.us.sentry.io
 openai.qualtrics.com
@@ -1414430,6 +1414445,12 @@ roovza.inapps.appsflyersdk.com
 roovza.launches.appsflyersdk.com
 roovza.skadsdk.appsflyersdk.com
 servd-anthropic-website.b-cdn.net
+stitch.googleapis.com
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
+wide-youtube.l.google.com
+youtube-ui.l.google.com
+youtube.googleapis.com
+youtubeembeddedplayer.googleapis.com
+youtubei.googleapis.com
 yt3.googleusercontent.com
