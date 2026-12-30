@@ -203210,6 +203210,7 @@
 +.adroitindex.com
 +.adrt-aa.top
 +.adrvavada.com
++.ads-api.tiktok.com
 +.ads-argon.ru
 +.ads-b.ru
 +.ads-bars.ru
@@ -203222,7 +203223,9 @@
 +.ads-orgproekt.ru
 +.ads-promo.ru
 +.ads-serviceuse.com
++.ads-sg.tiktok.com
 +.ads-twitter.com
++.ads.tiktok.com
 +.ads.youtube.com
 +.ads163.ru
 +.ads7pokerdom.com
@@ -216493,6 +216496,7 @@
 +.analytics-1-info.ru
 +.analytics-invest.com
 +.analytics-mx.icu
++.analytics-sg.tiktok.com
 +.analytics-space.com
 +.analytics-space.net
 +.analytics-titan.com
@@ -381704,6 +381708,7 @@
 +.chat-hozn3.com
 +.chat-nashaplaneta.ru
 +.chat-s-devushkami.com
++.chat.baidu.com
 +.chat.com
 +.chat.md
 +.chat.ru
@@ -439435,6 +439440,7 @@
 +.doubanio.com
 +.doubao-dev.com
 +.doubao.com
++.doubao.link
 +.doubaoapps.com
 +.doubaocdn.com
 +.doubelochka.ru
@@ -571675,6 +571681,7 @@
 +.google-invest.com
 +.google-skettchup.ru
 +.google-uk.biz
++.google.ai
 +.google.com
 +.google.dev
 +.google864344.top
@@ -874107,6 +874114,7 @@
 +.minimalray.com
 +.minimalzine.com
 +.minimax-russia.ru
++.minimax.cn
 +.minimax.io
 +.minimaxclub.ru
 +.minimaxi.com
@@ -878013,6 +878021,7 @@
 +.models-in-moscow.ru
 +.models-spb.ru
 +.modelschoolwaa.com
++.modelscope.cn
 +.modelsmsk.com
 +.modelsoftcorp.com
 +.modelspacee.com
@@ -1081655,6 +1081664,7 @@
 +.qianwen.aliyun.com
 +.qianwen.com
 +.qianwenai.com
++.qianwenaiapi.com
 +.qianyuan8888.com
 +.qibanao2.pro
 +.qibelea9.pro
@@ -1173735,6 +1173745,7 @@
 +.siliconcooking.com
 +.silicone-heaters.ru
 +.siliconeplastic.ru
++.siliconflow.cn
 +.siliconicpro.net
 +.siliconlivetrades.com
 +.silicontrade-ltd.com
@@ -1397274,6 +1397285,7 @@
 +.yiwustartgroup.ru
 +.yiwuyijin.net
 +.yix.casino
++.yiyan.baidu.com
 +.yiz.casino
 +.yj-lordfilm.ru
 +.yj6.casino
@@ -1414383,6 +1414395,7 @@
 +.zzzz2.live
 +.zzzzfilm.club
 +.zzzzzzzzzzzzzz.bid
+ads-api.twitter.com
 ai.zhaomi.cn
 aicode.clients.google.com
 aicode.clients6.google.com
