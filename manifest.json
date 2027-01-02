@@ -1,5 +1,5 @@
 {
-  "built_at": "2027-01-01T04:00:56.791515875Z",
+  "built_at": "2027-01-02T03:55:11.044724288Z",
   "inputs": [
     {
       "kind": "domains",
@@ -82,8 +82,8 @@
       "kind": "domains",
       "tag": "rkn-domains",
       "url": "https://raw.githubusercontent.com/Noktomezo/RussiaFancyLists/main/lists/blacklist/domains/full-sld.lst",
-      "sha256": "6927b2e4398c310c432ca012b5f5970b1036184a5ce2f9292a5d8cefb04d27ce",
-      "entries": 1420170
+      "sha256": "709e9ebb5cab23c925ab6bef75092f874add917cd1d1730c1cd4cf1443a93722",
+      "entries": 1420117
     },
     {
       "kind": "domains",
@@ -124,20 +124,20 @@
       "kind": "ips",
       "tag": "rkn-ip",
       "url": "https://raw.githubusercontent.com/Noktomezo/RussiaFancyLists/main/lists/blacklist/ipsets/full.lst",
-      "sha256": "e4150518e5a8e23624331bd1abad1e808896488ca793d65ed0fcd2fecced9d77",
-      "entries": 58580
+      "sha256": "500fd0071290e14c2e8ee68e2146befcd10148d32e8620854b5c8ac5e1c5ba20",
+      "entries": 58533
     }
   ],
   "outputs": [
     {
       "name": "geosite.dat",
-      "sha256": "b24bbdd9a4481427039bb87fededbf53d3a6d48289d27691188a9aa3d4a46eb3",
-      "bytes": 62850505
+      "sha256": "84aa910bb8ffb35f8e304de715abaf89cf9417ad0bc8a239808ef5a29ab7469a",
+      "bytes": 62848797
     },
     {
       "name": "geoip.dat",
-      "sha256": "ec97c488027df76ea1cd0d58b289367397aa3839c9199f417aa52135e4fe6021",
-      "bytes": 1183308
+      "sha256": "f97375defbbe97a93293f7c25e1ffb12d06599aaf1190c8bf2006c58013240cd",
+      "bytes": 1182368
     },
     {
       "name": "mihomo/direct-domains.txt",
@@ -151,13 +151,13 @@
     },
     {
       "name": "mihomo/proxy-domains.txt",
-      "sha256": "1968415dc1ddc0681ec02f52fd9e5faead4a59107353d33e5340b64ff3f44cc5",
-      "bytes": 27152617
+      "sha256": "121bd3e672b7b64df0ae9e8275b949aaef5f8f2d2dc1fe6e5df33bfd8ce01eaa",
+      "bytes": 27151963
     },
     {
       "name": "mihomo/proxy-ips.txt",
-      "sha256": "94377f1f1d640c303426c3017831dc570065af63c02feaecd6ddbdf2a536dc9b",
-      "bytes": 982167
+      "sha256": "74e4be0a8a43e4e7199b7056101a67999e0d24b20fede6f3460fb095a090c73f",
+      "bytes": 981526
     }
   ]
 }
